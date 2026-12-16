@@ -1,2 +1,1 @@
-# quillstack-fixed
-ms-network-security-lab · ms-security-lab-t206 (safe to delete)
+# quillstack-fixed (T2·06 lab): the same workflows, fixed. Safe to delete.
